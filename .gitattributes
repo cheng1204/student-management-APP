@@ -1,2 +1,5 @@
 # Auto detect text files and perform LF normalization
 * text=auto
+# Exclude generated desktop runners from GitHub language statistics
+/windows/** linguist-generated=true
+/linux/** linguist-generated=true
